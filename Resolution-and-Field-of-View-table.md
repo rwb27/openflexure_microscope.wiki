@@ -7,9 +7,9 @@ The resolution is set by the objective lens, though the illumination also has an
 | Raspberry Pi Camera v1 | ~2um | 10.6 (40mm stage) |
 | Raspberry Pi Camera v2 | ~1.5um | 13.2 (40mm stage) |
 | M12 lens in USB camera kit | <2um | 14.9 (65mm stage) |
-| 4x, 0.1NA objective | 4.4um | 0.86 (65mm stage) |
-| 10x, 0.25NA objective | 1.76um | 2.2 (65mm stage) |
-| 20x, 0.4NA objective | 1.1um | 4.3 (65mm stage) |
+| 4x, 0.1NA objective | 4.4um | 0.86* (65mm stage) |
+| 10x, 0.25NA objective | 1.76um | 2.2* (65mm stage) |
+| 20x, 0.4NA objective | 1.1um | 4.3* (65mm stage) |
 | 40x, 0.65NA objective | 0.7um | 8.6 (65mm stage) |
 | 100x, 1.25NA objective | 0.35um | 21.6 (65mm stage) |
 Figures with a * are estimated.  The stage heights are shown because the length of the optics module affects magnification - 40mm and 65mm are the two standard heights so far used in developing the optics.
