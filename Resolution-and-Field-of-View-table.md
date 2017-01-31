@@ -30,6 +30,7 @@ The field of view depends on the camera sensor size or eyepiece aperture of the 
 To calculate the size of the image, simply divide the the sensor size in mm from the second table by the "sample-to-sensor magnification" value from the first table.  To get the size of one pixel, do the same with the pixel size.  This has been done below for various combinations of optics and sensor.  NB the diagonal values are shown.
 
 | | OpenFlexure 40mm + Pi Camera v2 | OpenFlexure 65mm + Pi Camera v2 | OpenFlexure 65mm + USB Camera | Lab Microscope +  2/3" Sensor | Lab Microscope + 10x Eyepieces |
+|-|-|-|-|-|-|
 | Pi Camera lens v2 | 350um | | | | |
 | M12 lens (in kit) | | 309um | 470um | | |
 | 4x Objective | | 5350um | 8140um | 2700um | 4250um |
