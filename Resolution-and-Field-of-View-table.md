@@ -27,18 +27,18 @@ The field of view depends on the camera sensor size or eyepiece aperture of the 
 (1) When we ran this test the 5Mp camera was only running at 1.4Mp; we're working on the software for this!
 (2) This is estimated, rather than taken from the spec sheet of the chip.
 
-To calculate the size of the image, simply divide the the sensor size in mm from the second table by the "sample-to-sensor magnification" value from the first table.  To get the size of one pixel, do the same with the pixel size.  This has been done below for various combinations of optics and sensor.  NB the diagonal values are shown.
+To calculate the size of the image, simply divide the the sensor size in mm from the second table by the "sample-to-sensor magnification" value from the first table.  To get the size of one pixel, do the same with the pixel size.  The table below shows the diagonal field-of-view for the OpenFlexure Microscope using a Raspberry Pi camera, the USB 5Mp camera supplied in our kits, and a comparison to the same objective in a lab microscope using a 2/3" video camera and 10x eyepieces.
 
-| | OpenFlexure 40mm + Pi Camera v2 | OpenFlexure 65mm + Pi Camera v2 | OpenFlexure 65mm + USB Camera | Lab Microscope +  2/3" Sensor | Lab Microscope + 10x Eyepieces |
-|-|-|-|-|-|-|
-| Pi Camera lens v2 | 350um | | | | |
-| M12 lens (in kit) | | 309um | 470um | | |
-| 4x Objective | | 5350um | 8140um | 2700um | 4250um |
-| 10x Objective | | 2130um | 3240um | 1080um | 1700um |
-| 20x Objective | | 1070um | 1628um | 1080um | 1700um |
-| 40x Objective | | 535um | 814um | 270um | 425um |
-| 100x Objective | | 213um | 324um | 108um | 170um |
+|   |  PiCam v2 |  Our USB Cam. |  Lab Microscope +  2/3" Sensor |  10x Eyepieces |
+|---|---------------------------------|---------------------------------|-------------------------------|------------------------------|--------------------------------|
+| PiCam v2 lens (1) | 350um | | | | |
+| M12 lens (in kit) | 309um | 470um | | |
+| 4x Objective | 5350um | 8140um | 2700um | 4250um |
+| 10x Objective | 2130um | 3240um | 1080um | 1700um |
+| 20x Objective | 1070um | 1628um | 1080um | 1700um |
+| 40x Objective | 535um | 814um | 270um | 425um |
+| 100x Objective | 213um | 324um | 108um | 170um |
+(1) The Pi Camera lens v2 figure is given for a 40mm stage.  Everything else in the table is for a 65mm stage.
 
-
-The bottom line is that the basic OpenFlexure Microscope, using the lens from v2 of the Raspberry Pi camera, has a resolution roughly equivalent to a lab microscope with a decent 20x objective lens, but the magnification is closer to that of a 50x objective.  Comparing to a lab microscope equipped with a video camera, the sample-to-sensor magnification is generally the magnification specified on the objective, while the sensor size depends on the camera.  NB camera sizes given in fractions-of-an-inch are not actual sensor sizes - see the [Sensor Format page on Wikipedia](https://en.wikipedia.org/wiki/Image_sensor_format).  The comparison above quotes values for a 2/3" sensor (10.8mm diagonal), which is a typical size of sensor (fast CMOS sensors are often smaller than this, expensive microscopy cameras can be somewhat larger).  The eyepieces assume a 17mm diameter, which is about typical for 10x oculars.
+The bottom line is that the basic OpenFlexure Microscope, using the lens from v2 of the Raspberry Pi camera, has a resolution roughly equivalent to a lab microscope with a decent 20x objective lens, but the magnification is closer to that of a 50x objective.  The USB kit (using the lens supplied with the camera) gets a slightly larger field of view, and a slightly coarser resolution.  In a lab microscope equipped with a video camera, the sample-to-sensor magnification is generally the magnification specified on the objective, while the sensor size depends on the camera.  NB camera sizes given in fractions-of-an-inch are not actual sensor sizes - see the [Sensor Format page on Wikipedia](https://en.wikipedia.org/wiki/Image_sensor_format).  The comparison above quotes values for a 2/3" sensor (10.8mm diagonal), which is a typical size of sensor (fast CMOS sensors are often smaller than this, expensive microscopy cameras can be somewhat larger).  The eyepieces assume a 17mm "field number", which is about typical for 10x oculars.
 
