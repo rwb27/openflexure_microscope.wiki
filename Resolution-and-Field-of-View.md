@@ -35,10 +35,12 @@ To calculate the size of the image, simply divide the the sensor size in mm from
 | M12 lens (in kit) | 309um | 470um | | |
 | 4x Objective | 5350um | 8140um | 2700um | 4250um |
 | 10x Objective | 2130um | 3240um | 1080um | 1700um |
-| 20x Objective | 1070um | 1628um | 1080um | 1700um |
+| 20x Objective | 1070um | 1628um | 540um | 950um |
 | 40x Objective | 535um | 814um | 270um | 425um |
 | 100x Objective | 213um | 324um | 108um | 170um |
 (1) The Pi Camera lens v2 figure is given for a 40mm stage.  Everything else in the table is for a 65mm stage.
+
+![Comparison of the field of view for different microscopes with the same objective.](https://raw.githubusercontent.com/rwb27/openflexure_microscope/5.16-development/design_files/comparison_of_sensor_sizes.png)
 
 The bottom line is that the basic OpenFlexure Microscope, using the lens from v2 of the Raspberry Pi camera, has a resolution roughly equivalent to a lab microscope with a decent 20x objective lens, but the magnification is closer to that of a 50x objective.  The USB kit (using the lens supplied with the camera) gets a slightly larger field of view, and a slightly coarser resolution.  In a lab microscope equipped with a video camera, the sample-to-sensor magnification is generally the magnification specified on the objective, while the sensor size depends on the camera.  NB camera sizes given in fractions-of-an-inch are not actual sensor sizes - see the [Sensor Format page on Wikipedia](https://en.wikipedia.org/wiki/Image_sensor_format).  The comparison above quotes values for a 2/3" sensor (10.8mm diagonal), which is a typical size of sensor (fast CMOS sensors are often smaller than this, expensive microscopy cameras can be somewhat larger).  The eyepieces assume a 17mm "field number", which is about typical for 10x oculars.
 
