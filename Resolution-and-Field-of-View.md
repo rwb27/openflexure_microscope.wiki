@@ -34,11 +34,12 @@ To calculate the size of the image, simply divide the the sensor size in mm from
 | PiCam v2 lens (1) | 350um | | | | |
 | M12 lens (in kit) | 309um | 470um | | |
 | 4x Objective | 5350um | 8140um | 2700um | 4250um |
-| 10x Objective | 2130um | 3240um | 1080um | 1700um |
-| 20x Objective | 1070um | 1628um | 540um | 950um |
-| 40x Objective | 535um | 814um | 270um | 425um |
-| 100x Objective | 213um | 324um | 108um | 170um |
+| 10x Objective | 2168um | 3240um | 1080um | 1700um |
+| 20x Objective | 1084um | 1628um | 540um | 950um |
+| 40x Objective | 542um | 814um | 270um | 425um |
+| 100x Objective | 217um | 324um | 108um | 170um |
 (1) The Pi Camera lens v2 figure is given for a 40mm stage.  Everything else in the table is for a 65mm stage.
+(2) Objective values are calculated, based on a measurement with the 40x objective.
 
 ![Comparison of the field of view for different microscopes with the same objective.](https://raw.githubusercontent.com/rwb27/openflexure_microscope/5.16-development/design_files/comparison_of_sensor_sizes.png)
 
