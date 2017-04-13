@@ -30,8 +30,8 @@ The field of view depends on the camera sensor size or eyepiece aperture of the 
 To calculate the size of the image, simply divide the the sensor size in mm from the second table by the "sample-to-sensor magnification" value from the first table.  To get the size of one pixel, do the same with the pixel size.  The table below shows the diagonal field-of-view for the OpenFlexure Microscope using a Raspberry Pi camera, the USB 5Mp camera supplied in our kits, and a comparison to the same objective in a lab microscope using a 2/3" video camera and 10x eyepieces.
 
 |   |  PiCam v2 |  Our USB Cam. |  Lab Microscope +  2/3" Sensor |  10x Eyepieces |
-|---|---------------------------------|---------------------------------|-------------------------------|------------------------------|--------------------------------|
-| PiCam v2 lens (1) | 350um | | | | |
+|---|-----------|---------------|--------------------------------|----------------|
+| PiCam v2 lens (1) | 350um | | | |
 | M12 lens (in kit) | 309um | 470um | | |
 | 4x Objective | 5350um | 8140um | 2700um | 4250um |
 | 10x Objective | 2168um | 3240um | 1080um | 1700um |
