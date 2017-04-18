@@ -1,0 +1,7 @@
+Quite a few people other than Richard have now built a microscope.  It would be great to keep track of them!
+
+* [WaterScope](http://www.waterscope.org) sell kits, and are using the microscope for some cool water testing and looking into medical use as well. (I'm the one that produces the kits; do give me a yell if you want one and they're out of stock)
+* Matt at Public Lab built a [high-resolution v5.15](https://publiclab.org/notes/mathew/07-21-2016/openflexure-microscope-high-resolution-assembly) and a [pi lens based v5.15](https://publiclab.org/notes/mathew/04-17-2016/making-an-openflexure-microscope) and wrote an excellent blog article.
+* [STICLab](http://www.sticlab.co.tz/) are now making these in Tanzania, contact them if you'd like to buy one there!
+* Karl Heinz is now marketing them (high-res and low-res models) as [JuakaliScope](https://karlheinztondo.wixsite.com/juakalibox), available in Kenya (and [blogged about](http://www.gearbox.co.ke/blog/2017/2/9/the-juakaliscope)).
+* I ran a workshop at [GOSH 2017](http://openhardware.science/logistics/) and some of the participants wrote a [hilarious account](https://forum.openhardware.science/t/feedback-funback-on-the-openflexure-microscope-workshop/416) of their experience, complete with a [bilingual video](https://vimeo.com/213341233), awesome soundtrack, and important advice about coffee provision.
