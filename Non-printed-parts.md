@@ -1,12 +1,12 @@
 There are a number of non-printed parts in the microscope design.  The most basic version of the microscope requires:
 * 3x M3 screws, hexagon head, 25mm threaded length.
 * 3x M3 nut, preferably brass.  
-* 3x M3 washer
+* 4x M3 washer
 * 3x Viton O rings, 30mm inner diameter, 2mm thickness.  Can be replaced with #32 elastic bands (used to tension the actuators, you may want a spare or two!)
 * Camera and lens.  This could be the Raspberry Pi camera module, a webcam, or even an RMS-threaded microscope objective and a tube lens, depending on your requirements.  See below.
 * LED for illumination.
-* 2x M3x8mm screw for attaching sample clips (optional)
-* 2x M2x6mm screw for securing Raspberry Pi camera module (optional)
+* 3x M3x8mm screw for attaching sample clips (2) and illumination arm (1)
+* 2x M2x6mm screw for securing Raspberry Pi camera module (optional, until v5.17 when they are required)
 
 ## Camera and lens
 This is the most significant choice (at the moment) for your microscope.  It will set the price and the performance of the microscope, and there are quite a few options.  For camera, you can use a Raspberry Pi camera module, a Logitech C270 webcam, or a USB webcam with M12 lens mount (WaterScope sources these from China, I'm afraid I don't have a part number for you).  For the lens, you can either use the lens that came with the camera or an RMS objective lens, and tube length correction lens.  The "tube length correction lens" sits inside the optics module, and shifts the image formed by the objective so it focuses properly on the small camera sensor.  I use a [Comar Optics 40 PQ 16](http://www.comaroptics.com/components/lenses/simple-convex-lenses/quality-planoconvex-lenses) or 40 PC 16.  For the objective, the LS65 version of the microscope has 25mm from the objective thread to the sample, so you need a 25mm parfocal objective (sometimes called 185mm on eBay/AliExpress).  If you have a larger 35mm parfocal objective, you can use the same optics module with the LS75 version of the microscope, or use an LS65 frame with a 10mm spacer, and the LS75 illumination.
