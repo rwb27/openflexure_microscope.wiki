@@ -12,6 +12,7 @@ The resolution is set by the objective lens, though the illumination also has an
 | 20x, 0.4NA objective | 1.1um | 4.3* (65mm stage) |
 | 40x, 0.65NA objective | 0.7um | 8.6 (65mm stage) |
 | 100x, 1.25NA objective | 0.35um | 21.6 (65mm stage) |
+
 Figures with a * are estimated.  The stage heights are shown because the length of the optics module affects magnification - 40mm and 65mm are the two standard heights so far used in developing the optics.
 
 NB the objective lenses quoted above are typical values for lenses you might find in a research lab.  If you're comparing them to lenses in a microscope kit, make sure to check the numerical aperture (NA) as that's what determines the resolution.  The values in the table above are theoretical, at 532nm.
@@ -24,6 +25,7 @@ The field of view depends on the camera sensor size or eyepiece aperture of the 
 | [Raspberry Pi Camera v2](https://www.raspberrypi.org/products/camera-module-v2/) | 2464x3280 | 1.12um | 3.67x2.76mm | 4.60mm |
 | Logitech C270 | 1280x720 | 2.8um | 3.58x2.02mm | 4.11mm |
 | 5 Megapixel USB Camera (from kit) | 1400x1050 (1) | 4um (1) | 5.6x4.2mm (2) | 7.0mm (2) |
+| 6-LED VGA Webcam | 640x480 | 3um (2) | 1.9x1.4mm (2) | 2.4mm (2) |
 (1) When we ran this test the 5Mp camera was only running at 1.4Mp; we're working on the software for this!
 (2) This is estimated, rather than taken from the spec sheet of the chip.
 
