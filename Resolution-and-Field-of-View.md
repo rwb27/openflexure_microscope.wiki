@@ -26,6 +26,7 @@ The field of view depends on the camera sensor size or eyepiece aperture of the 
 | Logitech C270 | 1280x720 | 2.8um | 3.58x2.02mm | 4.11mm |
 | 5 Megapixel USB Camera (from kit) | 1400x1050 (1) | 4um (1) | 5.6x4.2mm (2) | 7.0mm (2) |
 | 6-LED VGA Webcam | 640x480 | 3um (2) | 1.9x1.4mm (2) | 2.4mm (2) |
+
 (1) When we ran this test the 5Mp camera was only running at 1.4Mp; we're working on the software for this!
 (2) This is estimated, rather than taken from the spec sheet of the chip.
 
