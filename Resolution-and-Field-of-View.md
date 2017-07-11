@@ -7,6 +7,7 @@ The resolution is set by the objective lens, though the illumination also has an
 | Raspberry Pi Camera v1 | ~2um | 10.6 (40mm stage) |
 | Raspberry Pi Camera v2 | ~1.5um | 13.2 (40mm stage) |
 | M12 lens in USB camera kit | <2um | 14.9 (65mm stage) |
+| Logitech C270 Webcam | ~1.5um | ? |
 | 4x, 0.1NA objective | 4.4um | 0.86* (65mm stage) |
 | 10x, 0.25NA objective | 1.76um | 2.2* (65mm stage) |
 | 20x, 0.4NA objective | 1.1um | 4.3* (65mm stage) |
