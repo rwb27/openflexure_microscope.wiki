@@ -9,7 +9,7 @@ There are two quantities that encapsulate a pretty good idea of a microscope's p
 | Raspberry Pi Camera v1 | ~2um |
 | Raspberry Pi Camera v2 | ~1.5um |
 | M12 lens in USB camera kit | <2um |
-| 40x, 0.65NA objective | 0.7um |
+| 40x, 0.65NA objective | 0.55um |
 | 100x, 1.25NA objective | 0.35um |
 
 We won't go into the optics in any detail here - that's for another page (or possibly the excellent [Nikon MicroscopyU](http://www.olympusmicro.com/primer/anatomy/magnification.html)).  However, it's worth understanding a little about the optics, because different people use the quantity of magnification in different ways - and this is surprisingly important.  A traditional compound microscope has two magnification steps: the first uses the objective lens to create an image of the sample.  Typically this is 160mm behind the objective lens, and will be larger than the object being imaged.  The ratio of these two sizes is the magnification of the objective, and it is almost universally between 4x and 100x.  The resolution of the objective is determined by its [Numerical Aperture (NA)](https://www.microscopyu.com/microscopy-basics/numerical-aperture), but most objectives of a given magnification will have a fairly similar NA, so it is common to specify just the magnification of the objective used when taking an image.  In most scientific situations, it is the objective's magnification that is quoted.  Generally, in a microscope, **the objective lens sets the resolution**.  It usually also places an upper limit on the field of view - but that's usually limited by the objective (or camera sensor).
