@@ -12,3 +12,6 @@ See [[Resolution and Field of View]].
 
 ### How can I download an STL file from GitHub?
 This is explained in [[downloading STL files from GitHub]].
+
+### What's the best way to contact you with questions about the microscope?
+I encourage everyone to [raise an issue](https://github.com/rwb27/openflexure_microscope/issues) if you have found something confusing or need more information - it means the answer stays online so others can find it.  If there's something that, for whatever reason, isn't appropriate for GitHub, contact Richard Bowman at the University of Bath (no emails here to avoid spam, but I'm quite googlable).
