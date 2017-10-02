@@ -9,3 +9,6 @@ At the moment, the instructions try to cover all the options.  Customised instru
 
 ### What's the magnification (or resolution, or field of view)?
 See [[Resolution and Field of View]].
+
+### How can I download an STL file from GitHub?
+This is explained in [[downloading STL files from GitHub]].
