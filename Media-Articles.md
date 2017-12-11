@@ -1,5 +1,6 @@
 It would be great to keep track of media mentions.  This page has started too late, but better late than never.  This page should probably be deleted if it doesn't grow...
 
+* [Tech Radar](http://www.techradar.com/news/the-quest-for-open-science) November 2017 - an embarrassingly nice article about the project, that goes into reasonable depth about what's happened so far and our plans for the future.
 * [Medium blog post](https://medium.com/@richardbowman_52325/the-openflexure-microscope-goes-to-mozfest-2017-b27499ec896a) before going to MozFest
 * [University of Bath news item](http://www.bath.ac.uk/research/news/2017/08/01/3d-printed-microscopes/)
 * [3D Print.com](https://3dprint.com/165457/openflexure-3d-printed-microscope/)
@@ -8,4 +9,3 @@ It would be great to keep track of media mentions.  This page has started too la
 * [Lab Times](http://www.labtimes.org/labtimes/trick/tricks/2016_02.lasso)
 * [Hackster.io](https://blog.hackster.io/a-3d-printed-raspberry-pi-based-microscope-for-water-testing-2423f5d0e6a5)
 * [Review of Scientific Instruments](http://dx.doi.org/10.1063/1.4941068)
-* [Tech Radar](http://www.techradar.com/news/the-quest-for-open-science)
