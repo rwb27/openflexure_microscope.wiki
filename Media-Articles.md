@@ -8,3 +8,4 @@ It would be great to keep track of media mentions.  This page has started too la
 * [Lab Times](http://www.labtimes.org/labtimes/trick/tricks/2016_02.lasso)
 * [Hackster.io](https://blog.hackster.io/a-3d-printed-raspberry-pi-based-microscope-for-water-testing-2423f5d0e6a5)
 * [Review of Scientific Instruments](http://dx.doi.org/10.1063/1.4941068)
+* [Tech Radar](http://www.techradar.com/news/the-quest-for-open-science)
