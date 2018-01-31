@@ -18,3 +18,9 @@ The microscope should print fine without any support material, and often without
 
 ### What's the best way to contact you with questions about the microscope?
 I encourage everyone to [raise an issue](https://github.com/rwb27/openflexure_microscope/issues) if you have found something confusing or need more information - it means the answer stays online so others can find it.  If there's something that, for whatever reason, isn't appropriate for GitHub, contact Richard Bowman at the University of Bath (no emails here to avoid spam, but I'm quite googlable).
+
+### How do I know if it's printed correctly?
+This isn't documented as nicely as it could be (it would be good to add it to the DocuBricks documentation) but Richard has put together some diagrams of the [quality checks](https://github.com/rwb27/openflexure_microscope/blob/master/docs/images/microscope_body_quality_checks.pdf) he does to make sure it's printed OK.
+
+### You refer to bits of the microscope and I don't know which bit you mean!
+There's now a reference sheet on [the names of bits of the microscope](https://github.com/rwb27/openflexure_microscope/blob/master/docs/images/microscope_body_part_names.pdf).  This will probably move in the fullness of time, but hopefully that's helpful for now.
