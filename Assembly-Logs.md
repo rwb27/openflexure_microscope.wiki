@@ -8,6 +8,7 @@ Quite a few people other than Richard have now built a microscope.  It would be 
 * Karl Heinz is now marketing them (high-res and low-res models) as [JuakaliScope](https://karlheinztondo.wixsite.com/juakalibox), available in Kenya (and [blogged about](http://www.gearbox.co.ke/blog/2017/2/9/the-juakaliscope)).
 * I ran a workshop at [GOSH 2017](http://openhardware.science/logistics/) and some of the participants wrote a [hilarious account](https://forum.openhardware.science/t/feedback-funback-on-the-openflexure-microscope-workshop/416) of their experience, complete with a [bilingual video](https://vimeo.com/213341233), awesome soundtrack, and important advice about coffee provision.
 * [Proteus Microscopy](https://www.facebook.com/Proteus-Microscopy-2047303305514232/) are doing some cool stuff in Chile!
+* Tech for Trade have [made microscopes from recycled plastic bottles](https://twitter.com/techfortrade/status/931185662451245057)
 
 There's definitely more that have been built/tweeted about but not written up.  [WaterScope tweets](https://twitter.com/search?q=waterscope&src=typd&lang=en) relatively often, and here's some of the ones from other people I've spotted so far:
 * https://twitter.com/theJeenaLee/status/784618704168419328
