@@ -1,5 +1,6 @@
 It would be great to keep track of media mentions.  This page has started too late, but better late than never.  This page should probably be deleted if it doesn't grow...
 
+* [Physics World](https://physicsworld.com/a/open-science-hardware-in%E2%80%AFthe-developing-world/) August 2018
 * [Reddit AMA](https://www.reddit.com/r/science/comments/7x8wsf/im_dr_richard_bowman_a_physicist_creating_cheap/)
 * [TechSpark](https://techspark.co/6-cool-open-source-projects-built-in-bristol-and-bath/) February 2018
 * [Tech Radar](http://www.techradar.com/news/the-quest-for-open-science) November 2017 - an embarrassingly nice article about the project, that goes into reasonable depth about what's happened so far and our plans for the future.
